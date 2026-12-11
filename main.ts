@@ -1,4 +1,5 @@
 // The Fridge at 3 A.M.
+// Cold shelves teach a slow kind of waiting that daylight never asks for.
 // A tiny hand-rolled rasterizer + PNG encoder. No dependencies.
 // Draws one 1024x1024 frame: an open fridge glowing in a dark kitchen,
 // where a cake with a missing slice looks guilty, a leftover tub is
